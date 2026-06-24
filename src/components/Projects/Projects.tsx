@@ -1,3 +1,4 @@
+import './Projects.css';
 const Projects = () => {
   return (
     <section>
@@ -6,14 +7,6 @@ const Projects = () => {
         id="projectsContainer"
         className="projects-grid"
       ></div>
-      <div>
-        <button
-          id="loadMoreBtn"
-          className="load-more-btn"
-        >
-          Загрузить ещё проекты
-        </button>
-      </div>
     </section>
   );
 };

@@ -1,84 +1,69 @@
+import { useState } from 'react';
+import './Resume.css';
+
 const Resume = () => {
+  const [activeTab, setActiveTab] = useState('edu');
+
+  const tabs = [
+    {
+      id: 'edu',
+      label: '🎓 Образование',
+      content: (
+        <ul>
+          <li>
+            <strong>Финансовый университет при Правительстве РФ</strong> —
+            Бакалавр, Прикладные информационные системы в экономике и финансах
+            (2024–2029)
+          </li>
+          <li>
+            <strong>Колледж информатики и программирования</strong> — СПО,
+            Программирование в компьютерных системах (2020–2024)
+          </li>
+        </ul>
+      )
+    },
+    {
+      id: 'skills',
+      label: '⚙️ Навыки',
+      content: (
+        <div>
+          <span className="project-tech">JavaScript/TypeScript</span>
+          <span className="project-tech">React / Next.js</span>
+          <span className="project-tech">SASS / CSS / CSS Modules</span>
+          <span className="project-tech">Git & CI/CD</span>
+          <span className="project-tech">WebPack / Vite</span>
+          <span className="project-tech">Babel</span>
+          <span className="project-tech">ESLint</span>
+          <span className="project-tech">Jest</span>
+        </div>
+      )
+    }
+  ];
+
   return (
     <section>
       <h2 className="section-title">📄 Интерактивное резюме</h2>
       <div className="resume-tabs">
         <div className="tab-buttons">
-          <button
-            className="tab-btn active"
-            data-tab="exp"
-          >
-            💼 Опыт работы
-          </button>
-          <button
-            className="tab-btn"
-            data-tab="edu"
-          >
-            🎓 Образование
-          </button>
-          <button
-            className="tab-btn"
-            data-tab="skills"
-          >
-            ⚙️ Навыки
-          </button>
+          {tabs.map((tab) => (
+            <button
+              key={tab.id}
+              className={`tab-btn ${activeTab === tab.id ? 'active' : ''}`}
+              onClick={() => setActiveTab(tab.id)}
+            >
+              {tab.label}
+            </button>
+          ))}
         </div>
         <div className="tab-content">
-          <div
-            className="tab-pane active-pane"
-            id="exp"
-          >
-            <ul>
-              <li>
-                <strong>Senior Frontend Developer, TechCorp</strong> (2022–н.в.)
-                — Разработка SPA на React, внедрение TypeScript, оптимизация
-                производительности.
-              </li>
-              <li>
-                <strong>Fullstack-разработчик, WebStudio</strong> (2020–2022) —
-                Создание REST API (Node.js, Express), интеграция с PostgreSQL,
-                разработка клиентской части на Vue.
-              </li>
-              <li>
-                <strong>Junior Web Developer, Freelance</strong> (2018–2020) —
-                Верстка и создание сайтов на заказ, поддержка проектов.
-              </li>
-            </ul>
-          </div>
-          <div
-            className="tab-pane"
-            id="edu"
-          >
-            <ul>
-              <li>
-                <strong>СПбПУ Петра Великого</strong> — Магистр, Информационные
-                системы (2020–2022)
-              </li>
-              <li>
-                <strong>ИТМО</strong> — Бакалавр, Программная инженерия
-                (2016–2020)
-              </li>
-              <li>
-                Сертификаты: React Advanced (2023), Node.js Design Patterns
-                (2022)
-              </li>
-            </ul>
-          </div>
-          <div
-            className="tab-pane"
-            id="skills"
-          >
-            <div>
-              <span className="project-tech">JavaScript/TypeScript</span>
-              <span className="project-tech">React / Next.js</span>
-              <span className="project-tech">Vue / Pinia</span>
-              <span className="project-tech">Node.js / Express</span>
-              <span className="project-tech">Python / FastAPI</span>
-              <span className="project-tech">Tailwind / CSS-in-JS</span>
-              <span className="project-tech">Git & CI/CD</span>
-              <span className="project-tech">PWA & Web Vitals</span>
+          {tabs.map((tab) => (
+            <div
+              key={tab.id}
+              className={`tab-pane ${activeTab === tab.id ? 'active-pane' : ''}`}
+            >
+              {tab.content}
             </div>
-          </div>
+          ))}
         </div>
       </div>
     </section>

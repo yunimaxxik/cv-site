@@ -5,6 +5,8 @@ import Resume from './components/Resume/Resume';
 import Contact from './components/Contact/Contact';
 import Feedback from './components/Feedback/Feedback';
 import Footer from './components/Footer/Footer';
+import './App.css';
+import Projects from './components/Projects/Projects';
 
 const App = () => {
   return (
@@ -13,6 +15,7 @@ const App = () => {
       <Profile />
       <About />
       <Resume />
+      <Projects />
       <Contact />
       <Feedback />
       <Footer />
