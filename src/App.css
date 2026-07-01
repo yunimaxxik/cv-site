@@ -9,33 +9,33 @@
     box-shadow 0.2s ease;
 }
 
-/* Переменные светлой темы */
 :root {
-  --bg-body: #f8fafc;
+  --bg-body: #f3f0ff;
   --bg-surface: #ffffff;
   --bg-card: #ffffff;
-  --text-primary: #0f172a;
-  --text-secondary: #334155;
-  --border: #e2e8f0;
-  --accent: #3b82f6;
-  --accent-hover: #2563eb;
+  --text-primary: #1e1b4b;
+  --text-secondary: #4c3d7a;
+  --border: #d9d0f0;
+  --accent: #7c3aed;
+  --accent-hover: #6d28d9;
   --shadow:
-    0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.02);
-  --shadow-hover: 0 20px 25px -12px rgba(0, 0, 0, 0.1);
+    0 10px 25px -5px rgba(80, 60, 160, 0.08),
+    0 8px 10px -6px rgba(80, 60, 160, 0.03);
+  --shadow-hover: 0 20px 25px -12px rgba(80, 60, 160, 0.15);
   --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 body.dark {
-  --bg-body: #0f172a;
-  --bg-surface: #1e293b;
-  --bg-card: #1e293b;
-  --text-primary: #f1f5f9;
-  --text-secondary: #cbd5e1;
-  --border: #334155;
-  --accent: #60a5fa;
-  --accent-hover: #93c5fd;
-  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
-  --shadow-hover: 0 20px 25px -12px rgba(0, 0, 0, 0.5);
+  --bg-body: #0f0a1a;
+  --bg-surface: #1e1a2e;
+  --bg-card: #1e1a2e;
+  --text-primary: #ede9fe;
+  --text-secondary: #c4b5fd;
+  --border: #2e2a4a;
+  --accent: #8b5cf6;
+  --accent-hover: #a78bfa;
+  --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+  --shadow-hover: 0 20px 25px -12px rgba(0, 0, 0, 0.7);
 }
 
 body {
@@ -63,6 +63,7 @@ section {
   margin: 64px 0;
   scroll-margin-top: 80px;
 }
+
 .section-title {
   font-size: 2rem;
   font-weight: 700;
@@ -82,6 +83,7 @@ section {
     transform: translateY(0);
   }
 }
+
 button {
   background: none;
   border: none;

@@ -8,8 +8,6 @@ const Profile = () => {
             src="https://randomuser.me/api/portraits/men/32.jpg"
             alt="Фото разработчика"
             loading="eager"
-            width="180"
-            height="180"
           />
         </div>
         <div className="profile-info">

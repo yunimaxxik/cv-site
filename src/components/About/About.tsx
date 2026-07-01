@@ -3,7 +3,7 @@ import './About.css';
 const About = () => {
   return (
     <section>
-      <h2 className="section-title">✨ О себе</h2>
+      <h2 className="section-title">О себе</h2>
       <div>
         <p>
           Привет! Я Никита — начинающий frontend-разработчик из Москвы. Окончил

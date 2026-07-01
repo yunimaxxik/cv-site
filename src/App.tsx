@@ -10,7 +10,7 @@ import Projects from './components/Projects/Projects';
 
 const App = () => {
   return (
-    <div className="container">
+    <>
       <Header />
       <Profile />
       <About />
@@ -19,7 +19,7 @@ const App = () => {
       <Contact />
       <Feedback />
       <Footer />
-    </div>
+    </>
   );
 };
 
