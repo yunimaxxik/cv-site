@@ -1,42 +1,205 @@
+/* ==========================================================================
+   HEADER LAYOUT & NAVIGATION
+   ========================================================================== */
+
 .header {
-  display: flex;
-  justify-content: space-between;
-  padding: 20px 10px;
-  background-color: purple;
   position: sticky;
   top: 0;
   z-index: 100;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+  backdrop-filter: blur(8px);
+  transition:
+    background-color var(--transition-speed) ease,
+    border-color var(--transition-speed) ease;
 }
 
-.header img {
-  max-width: 200px;
-  max-height: 100px;
-}
-
-.header__inner {
-  display: flex;
-  justify-content: space-between;
-  margin: 0 auto;
+.header-container {
   max-width: 1200px;
-  width: 100%;
-}
-
-.theme-toggle {
-  background: var(--bg-surface);
-  border: 1px solid var(--border);
-  border-radius: 60px;
-  padding: 8px 16px;
-  cursor: pointer;
-  font-size: 1rem;
-  font-weight: 500;
+  margin: 0 auto;
+  padding: 1rem 2rem;
   display: flex;
   align-items: center;
-  gap: 8px;
-  color: var(--text-primary);
-  transition: var(--transition);
-  box-shadow: var(--shadow);
+  justify-content: space-between;
 }
-.theme-toggle:hover {
-  transform: scale(1.02);
-  border-color: var(--accent);
+
+.logo {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--accent-primary);
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav a {
+  color: var(--text-secondary);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: var(--accent-primary);
+}
+
+/* ==========================================================================
+   DYNAMIC LANDSCAPE SWITCHER (DAY / NIGHT)
+   ========================================================================== */
+
+.theme-landscape-switch {
+  position: relative;
+  width: 80px;
+  height: 38px;
+  border-radius: 20px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition:
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.theme-landscape-switch.light {
+  border-color: #f3d082;
+  background-color: #fceabb;
+}
+
+.theme-landscape-switch.dark {
+  border-color: #0f1923;
+  background-color: #0b131b;
+}
+
+.bg-day,
+.bg-night {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+}
+
+.theme-landscape-switch.light .bg-day {
+  opacity: 1;
+}
+.theme-landscape-switch.light .bg-night {
+  opacity: 0;
+}
+
+.theme-landscape-switch.dark .bg-day {
+  opacity: 0;
+}
+.theme-landscape-switch.dark .bg-night {
+  opacity: 1;
+}
+
+.sun-icon {
+  position: absolute;
+  left: 10px;
+  top: 7px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 0 8px #ffffff;
+}
+
+.sun-glow {
+  position: absolute;
+  left: 4px;
+  top: 1px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.mountains-day {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 18px;
+}
+
+.mountains-day svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.crescent-moon {
+  position: absolute;
+  right: 12px;
+  top: 6px;
+  width: 18px;
+  height: 18px;
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+.star {
+  position: absolute;
+  color: #ffffff;
+  font-size: 6px;
+  line-height: 1;
+  opacity: 0.8;
+}
+
+.star-1 {
+  top: 6px;
+  left: 36px;
+  font-size: 5px;
+}
+.star-2 {
+  top: 12px;
+  left: 46px;
+  font-size: 4px;
+}
+.star-3 {
+  top: 18px;
+  left: 38px;
+  font-size: 5px;
+}
+.star-4 {
+  top: 8px;
+  left: 56px;
+  font-size: 4px;
+}
+
+.mountains-night {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 18px;
+}
+
+.mountains-night svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.switch-thumb {
+  position: relative;
+  z-index: 2;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.switch-thumb.light {
+  transform: translateX(42px);
+}
+
+.switch-thumb.dark {
+  transform: translateX(0);
 }

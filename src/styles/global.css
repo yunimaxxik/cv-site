@@ -1,0 +1,193 @@
+/* ==========================================================================
+   1. CSS VARIABLES (THEMES)
+   ========================================================================== */
+
+/* Light Theme (Default) */
+:root {
+  /* Backgrounds */
+  --bg-primary: #f8fafc; /* Очень легкий ледяной оттенок */
+  --bg-secondary: #ffffff;
+  --bg-tertiary: #edf2f7;
+
+  /* Text */
+  --text-primary: #0b132b; /* Околочерный с синим подтоном */
+  --text-secondary: #3a506b;
+  --text-muted: #5c6b73;
+
+  /* Accent (Electric Blue) */
+  --accent-primary: #0066ff; /* Яркий технологичный синий */
+  --accent-hover: #0052cc;
+  --accent-light: rgba(0, 102, 255, 0.1);
+
+  /* UI */
+  --border-color: #e2e8f0;
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --shadow-sm: 0 2px 6px rgba(0, 102, 255, 0.04);
+  --shadow-md: 10px 10px 25px rgba(0, 102, 255, 0.08);
+
+  /* Card & Modal backgrounds */
+  --card-bg: #ffffff;
+  --card-border: rgba(0, 0, 0, 0.06);
+
+  /* Misc */
+  --transition-speed: 0.3s;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Button variables */
+  --btn-bg: #ffffff;
+  --btn-text: #0f172a;
+  --btn-border: #cbd5e1;
+  --btn-hover-bg: #e2e8f0;
+
+  /* Переключатель темы (Light) — сделали темнее и контрастнее */
+  --switch-bg: #707070; /* Более тёмный серый фон корпуса */
+  --switch-thumb-bg: #ffffff; /* Яркий белый ползунок */
+  --switch-border: #9ca3af75; /* Четкая контрастная рамка */
+}
+
+/* Dark Theme Overrides */
+[data-theme='dark'] {
+  /* Background colors */
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+
+  /* Text colors */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #64748b;
+
+  /* Accent & Brand colors */
+  --accent-primary: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-light: rgba(59, 130, 246, 0.15);
+
+  /* UI Elements */
+  --border-color: #334155;
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md:
+    0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
+  --shadow-lg:
+    0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -4px rgba(0, 0, 0, 0.4);
+
+  /* Card & Modal backgrounds */
+  --card-bg: #1e293b;
+  --card-border: #334155;
+
+  /* Button variables */
+  --btn-bg: #1e293b;
+  --btn-text: #f8fafc;
+  --btn-border: #334155;
+  --btn-hover-bg: #334155;
+
+  /* Переключатель темы (Dark) */
+  --switch-bg: #0f172a; /* Глубокий темный фон */
+  --switch-thumb-bg: #1e293b; /* Графитовый ползунок */
+  --switch-border: #334155;
+}
+
+/* ==========================================================================
+   2. CSS RESET & BASE STYLES
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  /* Плавный переход при смене темы */
+  transition:
+    background-color var(--transition-speed) ease,
+    color var(--transition-speed) ease;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-primary);
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+a {
+  color: var(--accent-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+/* Form Elements */
+input,
+textarea,
+button,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Images & Media */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}

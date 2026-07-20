@@ -1,26 +1,27 @@
-import Header from './components/Header/Header';
-import Profile from './components/Profile/Profile';
-import About from './components/About/About';
-import Resume from './components/Resume/Resume';
-import Contact from './components/Contact/Contact';
-import Feedback from './components/Feedback/Feedback';
-import Footer from './components/Footer/Footer';
-import './App.css';
-import Projects from './components/Projects/Projects';
+import { Header } from './components/Header/Header';
+import { Footer } from './components/Footer/Footer';
+import { Profile } from './features/Profile/Profile';
+import { About } from './features/About/About';
+import { Projects } from './features/Projects/Projects';
+import { Resume } from './features/Resume/Resume';
+import { Feedback } from './features/Feedback/Feedback';
+import { Contact } from './features/Contact/Contact';
 
-const App = () => {
+export function App() {
   return (
-    <>
+    <div className="app">
       <Header />
-      <Profile />
-      <About />
-      <Resume />
-      <Projects />
-      <Contact />
-      <Feedback />
+      <main className="main-content">
+        <Profile />
+        <About />
+        <Projects />
+        <Resume />
+        <Feedback />
+        <Contact />
+      </main>
       <Footer />
-    </>
+    </div>
   );
-};
+}
 
 export default App;
