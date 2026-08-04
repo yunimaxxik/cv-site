@@ -8,7 +8,7 @@ export const Header = () => {
     <header className="header">
       <div className="header-container">
         <div className="logo">
-          <span>&lt;Dev /&gt;</span>
+          <span>&lt;Noxis /&gt;</span>
         </div>
 
         <nav className="nav">
@@ -18,7 +18,6 @@ export const Header = () => {
           <a href="#contact">Контакты</a>
         </nav>
 
-        {/* Адаптивный переключатель (День / Ночь) */}
         <button
           className={`theme-landscape-switch ${theme}`}
           onClick={toggleTheme}

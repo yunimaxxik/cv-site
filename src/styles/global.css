@@ -5,30 +5,29 @@
 /* Light Theme (Default) */
 :root {
   /* Backgrounds */
-  --bg-primary: #f8fafc; /* Очень легкий ледяной оттенок */
-  --bg-secondary: #ffffff;
-  --bg-tertiary: #edf2f7;
+  --bg-primary: #faf6ef; /* Мягкий слоновый фон с золотистым оттенком */
+  --bg-secondary: #ffffff; /* Чистый белый для карточек и шапки */
+  --bg-tertiary: #f3ebd9; /* Подложки, активные кнопки и элементы */
 
-  /* Text */
-  --text-primary: #0b132b; /* Околочерный с синим подтоном */
-  --text-secondary: #3a506b;
-  --text-muted: #5c6b73;
+  /* Text colors — тёплый тёмно-коричневый графит вместо холодного черного */
+  --text-primary: #2c221e; /* Глубокий тёмный каштановый */
+  --text-secondary: #635249; /* Уютный приглушенный древесно-серый */
+  --text-muted: #9c897d; /* Для мелких подписей */
 
-  /* Accent (Electric Blue) */
-  --accent-primary: #0066ff; /* Яркий технологичный синий */
-  --accent-hover: #0052cc;
-  --accent-light: rgba(0, 102, 255, 0.1);
+  /* Accent colors — тёплые янтарные и золотисто-оранжевые (как на дюнах) */
+  --accent-primary: #d97706; /* Насыщенный янтарный / Amber */
+  --accent-hover: #b45309; /* Тёмный янтарно-оранжевый при наведении */
+  --accent-light: rgba(217, 119, 6, 0.12); /* Мягкое золотистое свечение */
 
-  /* UI */
-  --border-color: #e2e8f0;
-  --card-bg: #ffffff;
-  --card-border: #e2e8f0;
-  --shadow-sm: 0 2px 6px rgba(0, 102, 255, 0.04);
-  --shadow-md: 10px 10px 25px rgba(0, 102, 255, 0.08);
+  /* UI Elements — под цвет рамки и теней переключателя */
+  --border-color: #e8dccb; /* Песочно-бежевая граница */
+  --shadow-sm: 0 2px 8px rgba(44, 34, 30, 0.05);
+  --shadow-md: 0 8px 24px rgba(44, 34, 30, 0.08);
+  --shadow-lg: 0 16px 36px rgba(44, 34, 30, 0.12);
 
   /* Card & Modal backgrounds */
   --card-bg: #ffffff;
-  --card-border: rgba(0, 0, 0, 0.06);
+  --card-border: #ede1d0;
 
   /* Misc */
   --transition-speed: 0.3s;
@@ -51,31 +50,29 @@
 /* Dark Theme Overrides */
 [data-theme='dark'] {
   /* Background colors */
-  --bg-primary: #0f172a;
-  --bg-secondary: #1e293b;
-  --bg-tertiary: #334155;
+  --bg-primary: #0b131b; /* Основной фон сайта (в точности как у ночного свитчера) */
+  --bg-secondary: #0f1923; /* Фон шапки и карточек */
+  --bg-tertiary: #1b2a37; /* Подложки, активные элементы и кнопки */
 
-  /* Text colors */
-  --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
-  --text-muted: #64748b;
+  /* Text colors — светлые холодные тона с легким синим подтоном */
+  --text-primary: #f0f4f8; /* Мягкий белесый текст */
+  --text-secondary: #94a3b8; /* Приглушенный серо-голубой */
+  --text-muted: #64748b; /* Для мелких подписей */
 
-  /* Accent & Brand colors */
-  --accent-primary: #3b82f6;
-  --accent-hover: #60a5fa;
-  --accent-light: rgba(59, 130, 246, 0.15);
+  /* Accent colors — сине-серый и свечение луны (#2d4253 / #38bdf8) */
+  --accent-primary: #38bdf8; /* Яркий ночной лазурный акцент */
+  --accent-hover: #0ea5e9; /* Насыщенный синий при наведении */
+  --accent-light: rgba(56, 189, 248, 0.12); /* Мягкое свечение лунного света */
 
-  /* UI Elements */
-  --border-color: #334155;
-  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
-  --shadow-md:
-    0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -2px rgba(0, 0, 0, 0.3);
-  --shadow-lg:
-    0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -4px rgba(0, 0, 0, 0.4);
+  /* UI Elements — границы в тонах ночных гор */
+  --border-color: #1e2d3d;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.6);
 
   /* Card & Modal backgrounds */
-  --card-bg: #1e293b;
-  --card-border: #334155;
+  --card-bg: #0f1923;
+  --card-border: #1e2d3d;
 
   /* Button variables */
   --btn-bg: #1e293b;
